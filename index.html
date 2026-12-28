@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alejandro Acevedo | Data portfolio</title>
+<meta name="description" content="Data pipelines, dashboards and data science projects by Alejandro Acevedo.">
+<style>
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 system-ui,Arial,sans-serif;color:#1c2733;background:#fff}
+main,header{max-width:1040px;margin:auto;padding:0 24px}header{padding-top:64px}h1{font-size:40px;line-height:1.15;margin:0 0 14px}
+h2{font-size:27px;margin:64px 0 8px}h3{font-size:19px;margin:0 0 6px}p{max-width:68ch;margin:0 0 14px}a{color:#125a94}
+.note{background:#eef4fa;border-radius:8px;padding:14px 18px;max-width:none;margin-top:24px}
+img{width:100%;height:auto;display:block;border:1px solid #dfe5ea;border-radius:8px}figure{margin:28px 0}figcaption{margin-bottom:10px}figcaption b{display:block;font-size:19px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px;margin-top:24px}.two>*{margin:0}
+footer{max-width:1040px;margin:64px auto 40px;padding:20px 24px;border-top:1px solid #dfe5ea}
+</style></head><body>
+<header><h1>Alejandro Acevedo</h1>
+<p>Data analyst and economist in Medellín, Colombia. I build the pipelines, the dashboards and the analysis behind operational decisions.</p>
+<p>English C1, Spanish native. <a href="https://www.linkedin.com/in/jorge-alejandro-acevedoc">LinkedIn</a></p>
+<p class="note">All data shown here is synthetic. The problems come from my work in a healthcare services company, whose data is confidential.</p></header>
+<main>
+<h2>Dashboards</h2><p>Recreations of the kind of dashboards I build in Looker Studio.</p>
+<div class="two">
+<figure><figcaption><b>Commercial performance</b>Are we reaching the target, and who needs support?</figcaption><a href="dashboards/images/commercial.png"><img src="dashboards/images/commercial.png" alt="Sales dashboard with target, segments and results by sales rep"></a></figure>
+<figure><figcaption><b>Daily operations</b>When do people arrive, and how long do they wait?</figcaption><a href="dashboards/images/operations.png"><img src="dashboards/images/operations.png" alt="Operations dashboard with arrivals by hour, capacity and waiting time"></a></figure>
+<figure><figcaption><b>Customer satisfaction</b>What do unhappy customers mention?</figcaption><a href="dashboards/images/satisfaction.png"><img src="dashboards/images/satisfaction.png" alt="Satisfaction dashboard with net promoter score and ratings by site"></a></figure>
+<figure><figcaption><b>Call center</b>How many calls are lost, and when?</figcaption><a href="dashboards/images/call-center.png"><img src="dashboards/images/call-center.png" alt="Call center dashboard with calls by hour and outcome by weekday"></a></figure>
+</div>
+<h2>Data engineering</h2>
+<figure><img src="data-engineering/images/01-appointments-fhir.png" alt="FHIR API to Lambda to BigQuery to a view to Looker Studio"></figure>
+<figure><img src="data-engineering/images/02-attendance-billing.png" alt="Clinical API and S3 files to Lambda to BigQuery to pre-aggregated views to Looker Studio"></figure>
+<figure><img src="data-engineering/images/03-business-owned-sheets.png" alt="Chatbot to Google Sheet to external table to typed view to Looker Studio"></figure>
+<figure><img src="data-engineering/images/04-call-records.png" alt="Call records to Python to a clean table to Looker Studio"></figure>
+<h2>Data science</h2>
+<div class="two">
+<div><h3>Flattening the morning peak</h3><p>A queue simulation of a walk-in clinic. Moving 20% of flexible early patients to later hours cut the simulated average wait from 42 to 22 minutes.</p><img src="data-science/flattening-the-peak/waits.png" alt="Average wait by hour in three scenarios"></div>
+<div><h3>No-show risk</h3><p>A model that ranks appointments for reminder calls. Calling the riskiest 20% reached 38% of no-shows in a time-based test.</p><img src="data-science/no-show-risk/gains.png" alt="Share of no-shows reached by share of appointments called"></div>
+</div></main>
+<footer>The code and the notes for every project are in the GitHub repository.</footer>
+</body></html>

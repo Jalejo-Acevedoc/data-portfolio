@@ -1,0 +1,5 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+playwright  # only to redraw diagrams and dashboards
